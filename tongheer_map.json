@@ -75,6 +75,18 @@
     {
       "mark": "MCMASTER-CARR SUPPLY",
       "code": "McMaster"
+    },
+    {
+      "mark": "ALLOY FASTENERS",
+      "code": "ALLOY"
+    },
+    {
+      "mark": "GEXPRO",
+      "code": "GEXPRO"
+    },
+    {
+      "mark": "HILLMAN",
+      "code": "THE HILL"
     }
   ],
   "partnos": [
@@ -298,6 +310,12 @@
       "prefix": "2THA",
       "partno": "933 DIN316 (PT)",
       "subgroup": "931 DIN 316 (PT)",
+      "subConfirmed": true
+    },
+    {
+      "prefix": "2THA",
+      "partno": "DIN 912 SOCKET 316(PT)",
+      "subgroup": "DIN 912 SOCKET(PT)",
       "subConfirmed": true
     }
   ],
@@ -535,6 +553,12 @@
       "name": "DIN 933 HEX HEAD CAP SCREWS STAINLESS STEEL A4",
       "model": "DIN 933 A4",
       "partno": "933 DIN316 (PT)"
+    },
+    {
+      "prefix": "2THA",
+      "name": "DIN 912 HEX SOCKET SCREWS STAINLESS STEEL A4",
+      "model": "DIN 912 A4",
+      "partno": "DIN 912 SOCKET 316(PT)"
     }
   ],
   "customer_marks": [
