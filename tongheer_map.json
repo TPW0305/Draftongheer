@@ -331,6 +331,12 @@
       "partno": "304 BUTTON SOCKET(AM)",
       "subgroup": "304 BUTTONSOCKET(AM)",
       "subConfirmed": true
+    },
+    {
+      "prefix": "1THA",
+      "partno": "316 BUTTON SOCKET(AM)",
+      "subgroup": "316 BUTTONSOCKET(AM)",
+      "subConfirmed": true
     }
   ],
   "products": [
@@ -585,6 +591,12 @@
       "name": "HEX. BUTTON SOCKET SCREWS STAINLESS STEEL 304",
       "model": "HEX. BUTTON 304",
       "partno": "304 BUTTON SOCKET(AM)"
+    },
+    {
+      "prefix": "1THA",
+      "name": "HEX. BUTTON SOCKET SCREWS STAINLESS STEEL 316",
+      "model": "HEX. BUTTON 316",
+      "partno": "316 BUTTON SOCKET(AM)"
     }
   ],
   "customer_marks": [
