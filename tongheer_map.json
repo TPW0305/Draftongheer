@@ -87,6 +87,14 @@
     {
       "mark": "HILLMAN",
       "code": "THE HILL"
+    },
+    {
+      "mark": "PO#1140950,1144201",
+      "code": "KING SOCKE"
+    },
+    {
+      "mark": "MSC",
+      "code": "MSC"
     }
   ],
   "partnos": [
@@ -316,6 +324,12 @@
       "prefix": "2THA",
       "partno": "DIN 912 SOCKET 316(PT)",
       "subgroup": "DIN 912 SOCKET(PT)",
+      "subConfirmed": true
+    },
+    {
+      "prefix": "1THA",
+      "partno": "304 BUTTON SOCKET(AM)",
+      "subgroup": "304 BUTTONSOCKET(AM)",
       "subConfirmed": true
     }
   ],
@@ -559,6 +573,18 @@
       "name": "DIN 912 HEX SOCKET SCREWS STAINLESS STEEL A4",
       "model": "DIN 912 A4",
       "partno": "DIN 912 SOCKET 316(PT)"
+    },
+    {
+      "prefix": "1THA",
+      "name": "HEX HEAD LAG SCREWS STAINLES STEEL A2",
+      "model": "HEX LAG A2",
+      "partno": "304 HEX LAG A2  (AM)"
+    },
+    {
+      "prefix": "1THA",
+      "name": "HEX. BUTTON SOCKET SCREWS STAINLESS STEEL 304",
+      "model": "HEX. BUTTON 304",
+      "partno": "304 BUTTON SOCKET(AM)"
     }
   ],
   "customer_marks": [
