@@ -15,7 +15,7 @@ import urllib.request
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font
 
-VERSION = "1.1.12"  # เปลี่ยนเลขนี้พร้อมกับ version.json ทุกครั้งที่ออกเวอร์ชันใหม่
+VERSION = "1.1.13"  # เปลี่ยนเลขนี้พร้อมกับ version.json ทุกครั้งที่ออกเวอร์ชันใหม่
 # เวอร์ชันล่าสุดอ่านจาก branch main บน GitHub (เครื่องที่ติดตั้งแล้วจะถามอัปเดตเองตอนเปิดโปรแกรม)
 UPDATE_URL = "https://raw.githubusercontent.com/TPW0305/Draftongheer/main/"
 
@@ -389,7 +389,19 @@ def parse_report(path):
     if not rep.date:
         warn.append("ไม่พบวันที่อินวอยในรายงาน - กรอก INV_DATE เอง (dd/mm/yyyy)")
     elif not rep.etd:
-        warn.append("ไม่พบ ETD จึงตรวจการสลับวัน/เดือนของ INV_DATE ไม่ได้")
+        # ไม่มี ETD ให้เทียบ: ใช้เดือนที่ทำงานปัจจุบัน (วันนี้) ตัดสินว่าวันที่ถูกอ่านสลับวัน/เดือนหรือไม่
+        today = dt.date.today()
+        d = rep.date
+        swapped = dt.date(d.year, d.day, d.month) if d.day <= 12 and d.day != d.month else None
+        if (d.year, d.month) == (today.year, today.month):
+            pass
+        elif swapped and (swapped.year, swapped.month) == (today.year, today.month):
+            rep.date = swapped
+            warn.append(f"ไม่พบ ETD - สลับวัน/เดือนของ INV_DATE ให้ลงเดือนปัจจุบัน: {date_text(d)} → {date_text(swapped)}"
+                        " (ตรวจอีกครั้งในช่อง INV_DATE)")
+        else:
+            warn.append(f"ไม่พบ ETD และ INV_DATE {date_text(d)} ไม่อยู่ในเดือนปัจจุบัน ({today.month:02d}/{today.year})"
+                        " - ตรวจและแก้ในช่อง INV_DATE")
     else:
         gap = (rep.etd - rep.date).days
         if gap < 0 or gap > 60:
