@@ -337,6 +337,12 @@
       "partno": "316 BUTTON SOCKET(AM)",
       "subgroup": "316 BUTTONSOCKET(AM)",
       "subConfirmed": true
+    },
+    {
+      "prefix": "1THA",
+      "partno": "316 HE 4017 (AM)",
+      "subgroup": "316 HE 4017 (AM)",
+      "subConfirmed": true
     }
   ],
   "products": [
@@ -597,6 +603,12 @@
       "name": "HEX. BUTTON SOCKET SCREWS STAINLESS STEEL 316",
       "model": "HEX. BUTTON 316",
       "partno": "316 BUTTON SOCKET(AM)"
+    },
+    {
+      "prefix": "1THA",
+      "name": "ISO 4017 HEX HEAD CAP SCREWS STAINLESS STEEL A4",
+      "model": "ISO 4017 A4",
+      "partno": "316 HE 4017 (AM)"
     }
   ],
   "customer_marks": [
